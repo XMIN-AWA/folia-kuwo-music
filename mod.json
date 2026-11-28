@@ -1,0 +1,33 @@
+{
+  "folium": 2,
+  "id": "kuwo-music",
+  "name": "酷我音乐",
+  "version": "0.0.1",
+  "author": "XMIN-AWA",
+  "description": "酷我音乐音源：搜索、推荐歌单、歌单曲目、播放、歌词、封面、扫码登录。",
+  "client": "client.mjs",
+  "main": "index.cjs",
+  "locales": "locales",
+  "preview": "preview.jpg",
+  "folia": ">=0.8.0",
+  "sources": [
+    {
+      "id": "kuwo",
+      "name": {
+        "zh-CN": "酷我音乐",
+        "en": "Kuwo Music"
+      },
+      "requires": [
+        "search@1",
+        "songs@1",
+        "playback.audio@1",
+        "lyrics@1",
+        "auth@1",
+        "covers@1",
+        "recommendations@1",
+        "library@1",
+        "catalog@1"
+      ]
+    }
+  ]
+}

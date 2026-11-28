@@ -2,7 +2,7 @@
 
 给 [Folia](https://github.com/chthollyphile/folia-compound) 用的酷我音乐（Kuwo）音源。装上之后可以直接在 Folia 里搜索、播放酷我的歌，不用装任何本地服务或命令行工具。
 
-需要 **Folia 0.8.0 或更新版本**（`folium: 2` 音源接口）。
+需要 **Folia 0.8.2 或更新版本**（`folium: 2` 音源接口）。
 
 ## 功能
 
