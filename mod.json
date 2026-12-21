@@ -2,7 +2,7 @@
   "folium": 2,
   "id": "kuwo-music",
   "name": "酷我音乐",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "XMIN-AWA",
   "description": "酷我音乐音源：搜索、推荐歌单、歌单曲目、播放、歌词、封面、扫码登录。",
   "client": "client.mjs",
