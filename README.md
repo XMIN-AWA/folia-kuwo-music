@@ -17,7 +17,7 @@
 
 ## 安装
 
-1. 到 [Releases](../../releases) 下载最新的 `kuwo-source-*.zip`
+1. 在 Folia 的「设置 → 模组 → 市场」里找到「酷我音乐」直接安装；或者到 [Releases](../../releases) 下载最新的 `kuwo-music-*.zip`
 2. Folia → 设置 → 模组 → 安装模组，选这个 zip
 3. 启用「酷我音乐」音源，在顶部音源栏切到「酷我」
 
